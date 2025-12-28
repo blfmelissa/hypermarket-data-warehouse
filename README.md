@@ -37,7 +37,7 @@ hypermarket-data-warehouse/
 To successfully run the ETL jobs, you must configure the `kettle.properties` file to point to your local directories.
 
 **Step A: Open the configuration file**
-* **Windows** : `C:\Users\<votre_user>\.kettle\kettle.properties`
+* **Windows** : `C:\Users\<your_user>\.kettle\kettle.properties`
 * **Mac/Linux** : `~/.kettle/kettle.properties`
 
 **Step B: Add the environment variables**
@@ -87,8 +87,9 @@ The Power BI report is structured into several analytical pages, utilizing advan
 ## How to Run
 
 1.  **Run ETL:** Open `JOB_GLOBAL.kjb` in Pentaho and execute to process the Excel files from the `sources` folder.
-2.  **Open Report:** Open `powerbi/Projet_Hypermarche.pbix`.
+2.  **Open Report:** Open `powerbi/dashboard.pbix`.
 3.  **Refresh:** Click "Refresh" in Power BI to load the data processed by the ETL (ensure connection strings point to your local output).
 
 ---
+
 *This project was realized as part of the M2 BI & Analytics Case Study.*
