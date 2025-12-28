@@ -1,0 +1,10 @@
+*.lock
+*.recovery
+
+~$*.xlsx
+~$*.xls
+
+.DS_Store
+Thumbs.db
+
+*.log
